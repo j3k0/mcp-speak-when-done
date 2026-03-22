@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Project
+API_KEY
+launch
+
+# IDE
+.idea/
+.vscode/
+
+# Claude Code (user-specific)
+.claude/

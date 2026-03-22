@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-speak-when-done"
+version = "1.0.0"
+description = "MCP server that makes AI agents speak a brief summary of every response"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]",
+    "httpx",
+    "platformdirs",
+]
+
+[project.urls]
+Homepage = "https://github.com/j3k0/mcp-speak-when-done"
+
+[project.scripts]
+mcp-speak-when-done = "mcp_speak_when_done:main"
+
+[tool.setuptools]
+py-modules = ["mcp_speak_when_done"]
